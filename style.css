@@ -1,7 +1,38 @@
 /**
- * Theme Name: Blocksy Child
- * Description: Blocksy Child theme
- * Author: Creative Themes
+ * Theme Name: Teatro Musicado SP
+ * Description: Blocksy Child theme for Teatro Musicado SP project
+ * Author: Teatro Musicado SP
+ * Author URI: https://teatromusicado.com.br
+ * Version: 1.0.0
  * Template: blocksy
- * Text Domain: blocksy
+ * Text Domain: teatromusicadosp-tema
  */
+
+/** general **/
+a:hover {
+	text-decoration: underline;
+}
+
+/** home-page **/
+.home .wp-block-group .wp-block-tainacan-dynamic-items-list {
+	width: 100%;
+}
+.home .wp-block-group .wp-block-tainacan-dynamic-items-list .item-list-item span {
+	display: block;
+	position: absolute;
+	background-color: white;
+	padding: 8px 16px;
+	bottom: 30px;
+	right: 0px;
+	color: var(--theme-palette-color-1, #801500) !important;
+}
+.home .ct-container-full {
+	padding-bottom: 0;
+}
+
+/** tainacan collection item **/
+#metadata-section-default_section + .tainacan-item-section__metadata {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px 24px;
+}
